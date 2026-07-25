@@ -22,6 +22,32 @@ Then visit:
 http://localhost:8000
 ```
 
+## Run with Docker
+
+Build the production image with the multi-stage Dockerfile:
+
+```bash
+docker build -t lessgooo-ai-teacher-cameroon:local .
+```
+
+Run the container:
+
+```bash
+docker run --rm -p 8080:80 lessgooo-ai-teacher-cameroon:local
+```
+
+Then visit:
+
+```text
+http://localhost:8080
+```
+
+Or use Docker Compose:
+
+```bash
+docker compose up --build
+```
+
 ## Deploy
 
 This repo is ready for GitHub Pages from the `main` branch root.

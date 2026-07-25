@@ -1,0 +1,7 @@
+services:
+  lessgooo-ai-teacher-cameroon:
+    build: .
+    image: lessgooo-ai-teacher-cameroon:local
+    ports:
+      - "8080:80"
+    restart: unless-stopped
