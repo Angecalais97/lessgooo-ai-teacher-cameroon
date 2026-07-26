@@ -3,5 +3,6 @@ services:
     build: .
     image: lessgooo-ai-teacher-cameroon:local
     ports:
+      - 700:80
       - "8080:80"
-    restart: unless-stopped
+    restart: unless-stopped 
