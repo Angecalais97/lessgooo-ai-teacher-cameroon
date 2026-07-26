@@ -33,7 +33,7 @@ docker build -t lessgooo-ai-teacher-cameroon:local .
 Run the container:
 
 ```bash
-docker run --rm -p 8080:80 lessgooo-ai-teacher-cameroon:local
+docker run --rm -p 8080:80 lessgooo-ai-teacher-cameroon:local .
 ```
 
 Then visit:
